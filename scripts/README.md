@@ -26,7 +26,6 @@ venv\Scripts\python -m pip install requests aiohttp numpy pillow pyproj protobuf
 | `probe.html` | 自分の Google Maps API キーで「震災前」検索をするローカル専用ページ（`client: 'japan_prequake'`）。キーは `local_key.example.js` を `local_key.js` にコピーして書く（`local_key.js` は Git に含めない）。`http://localhost` で開き、キーの HTTP リファラー制限に localhost を追加しておく |
 | `miyagi.json` | 宮城県の県境（OpenStreetMap Nominatim から取得） |
 | `panos.csv` | 探索結果の生データ（panoid, 緯度, 経度, 撮影年月）。832,836 行 |
-| `area_candidates.py` | 範囲（緯度・経度の箱）の現在のストリートビューの位置から、未調査の検索地点を一定間隔で作る（米沢周辺の検索に使用） |
 | `probe09*.py`, `yonezawa.py` | 2009 年前半の画像や米沢周辺のつながりを調べた調査用スクリプト |
 | `*.log`, `frontier.json` | 探索時のログと、最後に残った未確認キュー（空） |
 
